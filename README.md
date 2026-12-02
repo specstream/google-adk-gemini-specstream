@@ -46,7 +46,7 @@ root_agent = Agent(
 
 A failed call comes back to Gemini as `{"error": "..."}` instead of stopping the run, so the agent can say what went wrong.
 
-## Gemini Enterprise and the MCP server
+## On the MCP server instead
 
 The same tools run from `https://api.specstream.ai/mcp`, a Streamable HTTP MCP server, with your key as a Bearer token: ADK's `McpToolset` and the Gemini CLI connect to it as they do to any HTTP MCP server. Setup: [specstream.ai/docs/mcp/gemini](https://specstream.ai/docs/mcp/gemini).
 
